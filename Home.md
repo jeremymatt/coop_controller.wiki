@@ -1,6 +1,6 @@
 Welcome to the coop_controller wiki!
 
-Pin list:
+**Pin list:**
 Open Door: Pin 20
 Close Door: Pin 21
 Lights on/off: Pin 13
