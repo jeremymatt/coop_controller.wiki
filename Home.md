@@ -6,7 +6,8 @@ Closeup of the enclosure, display, and manual controls:
 
 
 Interior of the enclosure:  
-![image](https://github.com/jeremymatt/coop_controller/assets/32210294/566ef5c5-18ad-415a-8feb-a25440d3111c)
+![image](https://github.com/jeremymatt/coop_controller/assets/32210294/762c4e64-1eed-4855-a605-90afe6dada82)
+
 
 Menu Options:  
 [Menu Options](https://github.com/jeremymatt/coop_controller/wiki/Menu-Options)
