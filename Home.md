@@ -2,7 +2,8 @@ This page provides an overview of the coop door controller hardware. The Raspber
 ![image](https://github.com/jeremymatt/coop_controller/assets/32210294/697f04ab-b5e7-4ace-b8d1-805faf4c1921)
 
 Closeup of the enclosure, display, and manual controls:  
-![image](https://github.com/jeremymatt/coop_controller/assets/32210294/7e9ec916-7c5d-4661-8977-8009f8d4bd38)
+![image](https://github.com/jeremymatt/coop_controller/assets/32210294/13a65578-45b9-4e9a-92a6-ba7c0b1ae527)
+
 
 Interior of the enclosure:  
 ![image](https://github.com/jeremymatt/coop_controller/assets/32210294/566ef5c5-18ad-415a-8feb-a25440d3111c)
