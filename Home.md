@@ -9,6 +9,9 @@ Closeup of the enclosure, display, and manual controls.  The voltage meter doesn
 Interior of the enclosure:  
 ![image](https://github.com/jeremymatt/coop_controller/assets/32210294/566ef5c5-18ad-415a-8feb-a25440d3111c)
 
+Menu Options:  
+[Menu Options](https://github.com/jeremymatt/coop_controller/wiki/Menu-Options)
+
 Wiring Diagram and pinout list:  
 [Wiring Diagram & Pinout](https://github.com/jeremymatt/coop_controller/wiki/Control-circuit-wiring-diagram-&-pinout)
 
