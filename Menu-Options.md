@@ -1,23 +1,23 @@
 **Menu 1:**  
 > Displays the time the door will open and close  
 
-**Menu 2: Menu** 
+**Menu 2:** 
 > Toggles manual control of the door.  Select to enter/exit sub-menu.  In sub-menu, up manually opens door, down manually closes door, and left/right stop door motion in place.  If door is over-ridden, alternate menu text is displayed in the menu cycle.  If alternate menu is displayed, left/right cancels the door override.  
 
-**Menu 3: Menu**  
+**Menu 3:**  
 > Toggles manual control of the lights.  Select to enter/exit sub-menu.  In sub-menu, up manually turns lights on, down manually turns off lights.  If door is over-ridden, alternate menu text is displayed in the menu cycle.  If alternate menu is displayed, left/right cancels the light override.  
 
-**Menu 4: Menu**  
+**Menu 4:**  
 > Displays the current date and time  
 
-**Menu 5: Menu**  
+**Menu 5:**  
 > Displays the state of the door sensor reed switches:  
 DC - Sensor that detects if door is closed  
 DO - Sensor that detects if door is open  
 op - Sensor switch is in "open" state  
 cl - Sensor switch is in "closed" state  
 
-**Menu 6: Menu**  
+**Menu 6:**  
 >  Manually turns the lights on for a 5-minute period after which the lights turn off.
 
 Control Buttons:  
