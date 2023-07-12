@@ -2,7 +2,7 @@ Menu descriptions:
   **Menu 1:**  
 > Displays the time the door will open and close  
 
-  **Menu 2: Menu ** 
+  **Menu 2: Menu** 
 > Toggles manual control of the door.  Select to enter/exit sub-menu  
 
   **Menu 3: Menu**  
