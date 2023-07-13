@@ -1,5 +1,3 @@
-Welcome to the coop_controller wiki!
-
 Pin list:  
 Open Door: Pin 20  
 Close Door: Pin 21  
