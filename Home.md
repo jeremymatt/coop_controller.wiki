@@ -1,4 +1,10 @@
-This page provides an overview of the coop door controller hardware. The Raspberry Pi and electronics are in the enclosure box.  A separate marine deep-cycle battery powers the system; the battery is kept charged with a battery maintainer.  The linear actuator opens and closes the door.  The slip connection prevents damage if the door becomes stuck and allows failure in a safe manner (e.g., it prevents broken hardware or the door from dropping on a chicken).  The magnetic reed switches are used to sense if the door is fully opened or closed.  
+This page provides an overview of the coop door controller hardware. The Raspberry Pi and electronics are in the enclosure box.  A separate marine deep-cycle battery powers the system; the battery is kept charged with a battery maintainer.  The linear actuator opens and closes the door.  The slip connection prevents damage if the door becomes stuck and allows failure in a safe manner (e.g., it prevents broken hardware or the door from dropping on a chicken). The magnetic reed switches are used to sense if the door is fully opened or closed. 
+Addition Details:
+1. [Menu Options](https://github.com/jeremymatt/coop_controller/wiki/Menu-Options)  
+1. [Door & Slip Connection Overview](https://github.com/jeremymatt/coop_controller/wiki/Door-design) 
+1. [Linear Actuator and Light Control Circuit Wiring Diagram & Pinout](https://github.com/jeremymatt/coop_controller/wiki/Control-circuit-wiring-diagram-&-pinout) 
+
+ 
 ![image](https://github.com/jeremymatt/coop_controller/assets/32210294/697f04ab-b5e7-4ace-b8d1-805faf4c1921)
 
 Closeup of the enclosure, display, and manual controls:  
@@ -8,12 +14,3 @@ Closeup of the enclosure, display, and manual controls:
 Interior of the enclosure:  
 ![image](https://github.com/jeremymatt/coop_controller/assets/32210294/762c4e64-1eed-4855-a605-90afe6dada82)
 
-
-Menu Options:  
-[Menu Options](https://github.com/jeremymatt/coop_controller/wiki/Menu-Options)
-
-Wiring Diagram and pinout list:  
-[Wiring Diagram & Pinout](https://github.com/jeremymatt/coop_controller/wiki/Control-circuit-wiring-diagram-&-pinout)
-
-Door and slip connection design:  
-[Door Design](https://github.com/jeremymatt/coop_controller/wiki/Door-design)
