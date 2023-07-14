@@ -23,6 +23,6 @@ cl - Sensor switch is in "closed" state
 Control Buttons:  
 ![image](https://github.com/jeremymatt/coop_controller/assets/32210294/3154c2b1-6f99-4732-aae7-8456a9b41fd7)
 
-Menu Organization:  
+Menu Organization (Note, the alt. display for Menu 6 is difficult to photograph as the display is updated every second but the LCD has a very slow refresh rate):  
 ![image](https://github.com/jeremymatt/coop_controller/assets/32210294/fa7afe82-9c80-4148-99bd-e999398a72ff)
 
