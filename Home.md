@@ -15,3 +15,5 @@ Closeup of the enclosure, display, and manual controls:
 Interior of the enclosure:  
 ![image](https://github.com/jeremymatt/coop_controller/assets/32210294/762c4e64-1eed-4855-a605-90afe6dada82)
 
+ToDo list:
+1. When the electric fencer is operating, the controller occasionally thinks that both the door switches are closed simultaneously and enters an error state.  I suspect that this is due to EMF from the fencer voltage spikes but have yet to determine a solution.
