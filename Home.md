@@ -1,5 +1,5 @@
-This page provides an overview of the coop door controller hardware. The Raspberry Pi and electronics are in the enclosure box.  A separate marine deep-cycle battery powers the system; the battery is kept charged with a battery maintainer.  The linear actuator opens and closes the door.  The slip connection prevents damage if the door becomes stuck and allows failure in a safe manner (e.g., it prevents broken hardware or the door from dropping on a chicken). The magnetic reed switches are used to sense if the door is fully opened or closed. 
-Addition Details:
+This page provides an overview of the coop door controller hardware. The Raspberry Pi and electronics are in the enclosure box.  A separate marine deep-cycle battery powers the system; the battery is kept charged with a battery maintainer.  The linear actuator opens and closes the door.  The slip connection prevents damage if the door becomes stuck and allows failure in a safe manner (e.g., it prevents broken hardware or the door from dropping on a chicken). The magnetic reed switches are used to sense if the door is fully opened or closed.  
+Additional Details:
 1. [Menu Options](https://github.com/jeremymatt/coop_controller/wiki/Menu-Options)  
 1. [Door & Slip Connection Overview](https://github.com/jeremymatt/coop_controller/wiki/Door-design) 
 1. [Linear Actuator and Light Control Circuit Wiring Diagram & Pinout](https://github.com/jeremymatt/coop_controller/wiki/Control-circuit-wiring-diagram-&-pinout) 
